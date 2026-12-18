@@ -18,4 +18,5 @@ int main(void)
 	printf("%d * %d = %d\n",num1,num2,product);
 	printf("%d / %d = %.4f\n",num1,num2,quotient);
 	printf("%d %% %d = %d\n",num1,num2,remainder);
+	return 0;
 }
